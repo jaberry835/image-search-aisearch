@@ -84,6 +84,49 @@
     margin-top: 20px;
 }
 
+.indexSwitcher {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    background: #e8f4fd;
+    border-bottom: 1px solid #0078d4;
+    margin-bottom: 12px;
+}
+
+.indexSwitcher label {
+    font-weight: 500;
+    color: #333;
+}
+
+.indexSelect {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #0078d4;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+}
+
+.indexSelect:focus {
+    outline: 2px solid #0078d4;
+    outline-offset: 2px;
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 20px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkboxLabel input {
+    cursor: pointer;
+}
+
 .searchBar {
     display: block;
     margin: 0 auto;
